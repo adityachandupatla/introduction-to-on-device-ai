@@ -1,0 +1,56 @@
+
+On-device AI
+
+	Cameras, IoT, ADAS (Advanced Driver Assistant Systems, i.e., Tesla FSD)
+
+	Advantages:
+	- Cost effective - no dependency on cloud
+	- Efficient - faster local processing
+	- Private - on-device data, never leaves your boundary
+	- Personalized - fine-tuned specific for your needs - learns over time
+
+Device in the loop deployment
+
+	1. Capture model
+
+		Refers to model architecture, i.e., number of weights, biases, inputs, count of layers, etc. This will be a graph like data structure
+
+	2. Compile for target device
+
+		Optimizing our model for the edge-device's architecture. Key characteristics
+		- Low latency
+		- Energy efficient
+		- Must be able to leverage hardware accelerators (NPU's) which will be available on the edge device
+
+		Processors available on edge devices:
+		
+		- CPU: general purpose computation (supports all possible flow-controls). Corresponding Software Component which can leverage this processor: Qualcomm
+
+		- GPU: high performance complex parallel computation. Corresponding Software Component which can leverage this processor: TensorFlow Lite
+		
+		- NPU: tailor-made for running neural networks. Corresponding Software Component which can leverage this processor: ONNX Runtime
+
+	3. Validate numerics
+
+	4. Measure performance
+
+	Once satisfied we deploy the model to consumer devices/hardware
+
+Applications
+
+	- Live translation
+	- Live transcription
+	- Photo potrait generation
+	- Photo AI Editing
+	- Semantic Search
+	- Text Summarization
+	- Virtual Assistants
+	- Writing Assistants
+	- Image generation
+
+Difference between image-segmentation and instance-segmentation
+
+	image-segmentation - segment image only by class (i.e. person, background, vehicle, etc)
+	
+	instance-segmentation - each instance labelled separately (i.e. every person will be colored via a different pixel, and we can distinguish among them)
+
